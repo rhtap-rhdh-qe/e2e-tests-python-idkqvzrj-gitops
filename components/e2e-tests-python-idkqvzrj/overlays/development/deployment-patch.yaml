@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/rhtap_qe/e2e-tests-python-idkqvzrj:azure-9cbd0f603d491a3bf08802dec682058f4b28ce45
+        - image: quay.io/rhtap_qe/e2e-tests-python-idkqvzrj:azure-e5daf8d41d9647ea0f3cfd056f116b481f591b09
           name: container-image
